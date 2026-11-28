@@ -3,10 +3,10 @@
     "description": "Binary installation for rust projects",
     "homepage": "https://github.com/cargo-bins/cargo-binstall",
     "license": "GPL-3.0-only",
-    "version": "1.28.0",
+    "version": "1.29.0",
     "bin": "cargo-binstall.exe",
-    "hash": "2d14621e291a92932bfe01f496571ea548c4050db8d30114649cd9045635f6f8",
-    "url": "https://github.com/cargo-bins/cargo-binstall/releases/download/v1.28.0/cargo-binstall-x86_64-pc-windows-msvc.full.zip",
+    "hash": "8188d322853c6a16c448e02fc6e7ef9a4fa8bd47d44ca807521c7150213269cf",
+    "url": "https://github.com/cargo-bins/cargo-binstall/releases/download/v1.29.0/cargo-binstall-x86_64-pc-windows-msvc.full.zip",
     "checkver": "github",
     "autoupdate": {
         "url": "https://github.com/cargo-bins/cargo-binstall/releases/download/v$version/cargo-binstall-x86_64-pc-windows-msvc.full.zip"
