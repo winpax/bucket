@@ -1,12 +1,12 @@
 {
-    "version": "8.38.0",
+    "version": "8.39.0",
     "description": "A cross-platform encrypted messaging service.",
     "homepage": "https://signal.org",
     "license": "GPL-3.0-only",
     "architecture": {
         "64bit": {
-            "url": "https://updates.signal.org/desktop/signal-desktop-win-8.38.0.exe#/dl.7z",
-            "hash": "sha512:a6589ac43533b0f117deeea00457c41ea3a42a29b1fd653886a368e8080562ecc42f1d633a0e1d3c3e3927968f5bdf71a57b24daaec9688b68ff1f535aa73534",
+            "url": "https://updates.signal.org/desktop/signal-desktop-win-8.39.0.exe#/dl.7z",
+            "hash": "sha512:0f4a3be7a6418c238d9104a8358c8943314cf404e6b2d5cb6ab26ea29c94af3cd9c8946c2df39ef8ad89db2e5363235dd498c6e3c70ed75c2b113e5be47d3b26",
             "pre_install": [
                 "Expand-7zipArchive \"$dir\\`$PLUGINSDIR\\app-64.7z\" \"$dir\"",
                 "Remove-Item \"$dir\\`$*\", \"$dir\\Uninstall*.exe\" -Recurse -Force"
