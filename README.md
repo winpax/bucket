@@ -21,7 +21,7 @@ The following is a list of the apps that are included
 |Clipboard|📋 Cut, copy, and paste anything, anywhere, all from the terminal. 😄 Easy, breezy, and beautiful.|0.10.0|
 |dirkill|Fast, reliable and interactive directory deletion tool|0.3.1|
 |evcxr|An evaluation context for Rust|0.23.0|
-|flutter|Google's SDK for crafting beautiful, fast user experiences for mobile, web, and desktop|3.50.3|
+|flutter|Google's SDK for crafting beautiful, fast user experiences for mobile, web, and desktop|3.50.4|
 |gh-cli|GitHub's official command line tool|2.108.0|
 |ignoreit|Quickly load .gitignore templates|3.0.0|
 |lapce-nightly|Lightning-fast and Powerful Code Editor written in Rust|nightly|
@@ -32,7 +32,7 @@ The following is a list of the apps that are included
 |sfsu-beta|Stupid Fast Scoop Utilities. Incredibly fast replacements for commonly used Scoop commands, written in Rust.|1.18.3|
 |sfsu|Stupid Fast Scoop Utilities. Incredibly fast replacements for commonly used Scoop commands, written in Rust.|1.18.3|
 |signal|A cross-platform encrypted messaging service.|8.39.3|
-|trunk|Build, bundle & ship your Rust WASM application to the web. |0.22.2|
+|trunk|Build, bundle & ship your Rust WASM application to the web. |0.22.3|
 |twitch-cli|CLI for Twitch's developer offerings|1.1.24|
 |WinXCorners|Hot corners for Windows 10 & 11|1.3.2|
 
