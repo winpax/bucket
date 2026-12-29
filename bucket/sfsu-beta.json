@@ -1,20 +1,20 @@
 {
-    "version": "0.118.4-beta.4",
+    "version": "0.118.4",
     "description": "Stupid Fast Scoop Utilities. Incredibly fast replacements for commonly used Scoop commands, written in Rust.",
     "homepage": "https://github.com/winpax/sfsu",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/winpax/sfsu/releases/download/v0.118.4-beta.4/sfsu-x86_64.exe#/sfsu.exe",
-            "hash": "759277bccccdd5dcfe38ecdf114c34875a8501f26a2d08219d1b152286934185"
+            "url": "https://github.com/winpax/sfsu/releases/download/v0.118.4/sfsu-x86_64.exe#/sfsu.exe",
+            "hash": "55365bcb7e73892deee7009a17edaec7a5f277c72cfb654f978c263d86ad31cb"
         },
         "32bit": {
-            "url": "https://github.com/winpax/sfsu/releases/download/v0.118.4-beta.4/sfsu-i686.exe#/sfsu.exe",
-            "hash": "b15b965709b4d3724c1c33075f3d71170899d2cffcc88f25b78da6fed5d49fe2"
+            "url": "https://github.com/winpax/sfsu/releases/download/v0.118.4/sfsu-i686.exe#/sfsu.exe",
+            "hash": "8ad29d6f8a36553c824cd1f67ca671b531262ae5cc92411199bf0c77a62910c3"
         },
         "arm64": {
-            "url": "https://github.com/winpax/sfsu/releases/download/v0.118.4-beta.4/sfsu-aarch64.exe#/sfsu.exe",
-            "hash": "c6c89f335739af4137cc2d10fc9df7dc7116b2ded866f90f46e9a6bd5e77be73"
+            "url": "https://github.com/winpax/sfsu/releases/download/v0.118.4/sfsu-aarch64.exe#/sfsu.exe",
+            "hash": "ce93600c710bf25bb7438b0ee7efbb2450f3579ebe8372962b7dd6aaf87195f4"
         }
     },
     "notes": "In order to replace scoop commands use `Invoke-Expression (&sfsu hook)` in your Powershell profile.",
